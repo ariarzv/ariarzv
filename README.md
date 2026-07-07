@@ -1,6 +1,10 @@
 <h1 align="center">Hi there 👋, I'm Aria Rezvani</h1>
 <h3 align="center">A passionate Computer Networking & Software Student from Iran 🇮🇷</h3>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ariarzv&label=Profile%20Views&color=blueviolet&style=flat" alt="ariarzv" />
+</p>
+
 ---
 
 ### 🚀 About Me
@@ -27,9 +31,21 @@
 
 ### 📊 My GitHub Stats
 
-![Aria's GitHub stats](https://github-readme-stats.vercel.app/api?username=ariarzv&show_icons=true&theme=tokyonight)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ariarzv&show_icons=true&theme=tokyonight" alt="Aria's GitHub stats" />
+</p>
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ariarzv&theme=tokyonight)
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ariarzv&theme=tokyonight" alt="GitHub Streak" />
+</p>
+
+---
+
+### 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=ariarzv&theme=tokyonight&no-frame=true&column=7" alt="Trophies" />
+</p>
 
 ---
 
